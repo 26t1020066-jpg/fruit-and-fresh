@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop - Fruit & Fresh</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-900">
+
+    <!-- NAVBAR -->
+    <header class="px-6 md:px-16 py-6 flex justify-between items-center border-b">
+
+        <a href="index.html" class="text-2xl font-bold">
+            FRUIT<span class="text-green-600">&</span>FRESH.
+        </a>
+
+        <nav class="hidden md:flex gap-8 text-sm">
+            <a href="index.html" class="hover:text-green-600">Home</a>
+            <a href="article.html" class="hover:text-green-600">Article</a>
+            <a href="shop.html" class="font-bold text-green-700">Shop</a>
+        </nav>
+
+        <a href="shop.html"
+           class="bg-black text-white px-6 py-3 rounded-full text-sm hover:bg-green-700">
+            Shop now
+        </a>
+
+    </header>
+
+
+    <!-- SHOP BANNER -->
+    <section class="relative mx-6 md:mx-16 mt-10 h-80 md:h-[450px] rounded-2xl overflow-hidden">
+
+        <img
+            src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600"
+            alt="Fresh market"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <div class="relative z-10 h-full flex flex-col justify-center items-center text-center text-white px-5">
+
+            <p class="uppercase tracking-widest text-sm mb-4">
+                Fresh and natural
+            </p>
+
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                Fresh Shop
+            </h1>
+
+            <p class="max-w-xl leading-7 mb-8">
+                Discover our collection of fresh fruits,
+                vegetables and healthy food.
+            </p>
+
+            <a href="#products"
+               class="bg-white text-black px-8 py-4 rounded-full hover:bg-green-600 hover:text-white">
+                Explore collection
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="px-6 md:px-16 py-16 text-center">
+
+        <p class="text-green-700 text-sm uppercase tracking-widest">
+            Our products
+        </p>
+
+        <h2 class="text-4xl font-bold mt-3">
+            Good food, good mood.
+        </h2>
+
+        <p class="text-gray-500 max-w-xl mx-auto mt-5 leading-7">
+            Carefully selected products to bring freshness
+            and natural goodness to your everyday meals.
+        </p>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section id="products" class="px-6 md:px-16 pb-20">
+
+        <div class="flex justify-between items-center mb-10">
+
+            <div>
+                <p class="text-green-700 text-sm">Fresh collection</p>
+
+                <h2 class="text-3xl font-bold mt-2">
+                    All products
+                </h2>
+            </div>
+
+            <p class="text-sm text-gray-500">
+                6 Products
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-12">
+
+            <!-- PRODUCT 1 -->
+            <a href="product.html" class="group">
+
+                <div class="overflow-hidden rounded-xl">
+                    <img
+                        src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=700"
+                        alt="Fresh apples"
+                        class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                </div>
+
+                <h3 class="font-bold mt-5">Fresh Apples</h3>
+
+                <p class="text-gray-500 text-sm mt-1">
+                    Natural and delicious
+                </p>
+
+                <p class="font-bold mt-3">$5.00 / kg</p>
+
+            </a>
+
+
+            <!-- PRODUCT 2 -->
+            <a href="product.html" class="group">
+
+                <div class="overflow-hidden rounded-xl">
+                    <img
+                        src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=700"
+                        alt="Fresh bananas"
+                        class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                </div>
+
+                <h3 class="font-bold mt-5">Fresh Bananas</h3>
+
+                <p class="text-gray-500 text-sm mt-1">
+                    Sweet and nutritious
+                </p>
+
+                <p class="font-bold mt-3">$3.00 / kg</p>
+
+            </a>
+
+
+            <!-- PRODUCT 3 -->
+            <a href="product.html" class="group">
+
+                <div class="overflow-hidden rounded-xl">
+                    <img
+                        src="https://images.unsplash.com/photo-1547514701-42782101795e?w=700"
+                        alt="Fresh oranges"
+                        class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                </div>
+
+                <h3 class="font-bold mt-5">Fresh Oranges</h3>
+
+                <p class="text-gray-500 text-sm mt-1">
+                    Rich in vitamin C
+                </p>
+
+                <p class="font-bold mt-3">$4.00 / kg</p>
+
+            </a>
+
+
+            <!-- PRODUCT 4 -->
+            <a href="product.html" class="group">
+
+                <div class="overflow-hidden rounded-xl">
+                    <img
+                        src="https://images.unsplash.com/photo-1518843875459-f738682238a6?w=700"
+                        alt="Fresh strawberries"
+                        class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                </div>
+
+                <h3 class="font-bold mt-5">Strawberries</h3>
+
+                <p class="text-gray-500 text-sm mt-1">
+                    Sweet fresh berries
+                </p>
+
+                <p class="font-bold mt-3">$6.00 / kg</p>
+
+            </a>
+
+
+            <!-- PRODUCT 5 -->
+            <a href="product.html" class="group">
+
+                <div class="overflow-hidden rounded-xl">
+                    <img
+                        src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=700"
+                        alt="Fresh mangoes"
+                        class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                </div>
+
+                <h3 class="font-bold mt-5">Fresh Mangoes</h3>
+
+                <p class="text-gray-500 text-sm mt-1">
+                    Tropical sweet taste
+                </p>
+
+                <p class="font-bold mt-3">$4.50 / kg</p>
+
+            </a>
+
+
+            <!-- PRODUCT 6 -->
+            <a href="product.html" class="group">
+
+                <div class="overflow-hidden rounded-xl">
+                    <img
+                        src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=700"
+                        alt="Fresh pineapple"
+                        class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                </div>
+
+                <h3 class="font-bold mt-5">Fresh Pineapple</h3>
+
+                <p class="text-gray-500 text-sm mt-1">
+                    Juicy tropical fruit
+                </p>
+
+                <p class="font-bold mt-3">$3.50 / kg</p>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white px-6 md:px-16 py-12">
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <div>
+                <h2 class="text-2xl font-bold">
+                    FRUIT&FRESH.
+                </h2>
+
+                <p class="text-gray-400 mt-4 max-w-sm">
+                    Bringing freshness and natural goodness
+                    to your everyday life.
+                </p>
+            </div>
+
+            <div class="md:text-right">
+
+                <h3 class="font-bold mb-4">Explore</h3>
+
+                <div class="flex md:justify-end gap-6 text-gray-400 text-sm">
+                    <a href="index.html">Home</a>
+                    <a href="article.html">Article</a>
+                    <a href="shop.html">Shop</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="border-t border-gray-700 mt-10 pt-6 text-gray-500 text-sm">
+            © 2026 Fruit & Fresh. All rights reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>
